@@ -13,10 +13,10 @@ Then you extend it with an asynchronous operation that simulates a slow backgrou
 ### Running on Docker
 docker-compose up --build
 
-##
-Swagger URL: http://localhost:8080/swagger-ui.html
+## Swagger URL:
+http://localhost:8080/swagger-ui.html
 
-##Endpoint List
+## Endpoint List
 GET    /schools
 POST   /schools
 GET    /schools/{id}
